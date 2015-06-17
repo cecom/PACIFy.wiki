@@ -1,0 +1,1 @@
+Please have a look at the [PACIFy-examples](https://github.com/cecom/PACIFy-examples) project. There you will find some predefined scenarios. Clone it and play around :-)
