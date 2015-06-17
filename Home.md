@@ -1,4 +1,4 @@
-# Welcome to the PACIFy!
+# Welcome to PACIFy!
 
 PACIFy stand's for **PA**ckage **C**onf**I**guration **F**ramework and it's main purpose is to get a step further in the devops movement. PACIFy solves the the problem of **How do i have to configure your package?**. 
 
